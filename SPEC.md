@@ -614,8 +614,8 @@ Envoy's orange "Go" and "Touch" buttons become standard Primary buttons. The "Lo
 |---|---|---|
 | Done, good | success | finished, healthy, done, synced, succeeded, ok, complete, sent, undone, fixed by agent, online, reviewed, resolved, verified fixed, pass, read, improved, final, linked, matched, travelling now |
 | Working or needs a look | warning | in progress, waiting, stale, due soon, running, pending, partial, incomplete, preparing, generating, sending, undoing, agent working, started, review, needs client, waiting for audit, not confirmed yet, awaiting approval, partly succeeded, partly read, needs consent, off, name match, not configured |
-| Failed or overdue | danger | failed, overdue, escalated, offline, agent failed, error, fail, incident, didn't stick, came back, new failure, worsened, couldn't be read, rejected |
-| Not started yet | info | queued, new, info, scheduled, to do, ready to send, ready, generated, upcoming |
+| Failed or overdue | danger | failed, overdue, escalated, offline, agent failed, error, fail, incident, didn't stick, came back, new failure, worsened, couldn't be read, rejected, action needed, couldn't check |
+| Not started yet | info | queued, new, info, scheduled, to do, ready to send, ready, generated, upcoming, check by hand |
 | Not applicable | `--vt-text-muted` (`.vt-pill--muted`) | draft, skipped, n/a, cancelled, unknown, not a problem, false positive, accepted risk, informational, bypassed, not licensed, not watched yet, not read yet, ended, removed, expired, revoked |
 
 Words added in v1.3.0, with the reason where it is not obvious: `accepted risk` and `false positive` are decisions, not problems, so muted. `off` is warning because it means a watcher that should be running is not. `came back` and `didn't stick` mean a fix failed, so danger. `ready` (generated, waiting for review) is info, like `ready to send`. `review` (has items to check before sending) is warning. Added in v1.3.1: `generated` (a report or document that still has to be reviewed or sent) is info, like `ready`; it is not success, because `sent` is the finished state. An app where nothing follows generation uses `done` instead.

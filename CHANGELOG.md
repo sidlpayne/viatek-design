@@ -3,6 +3,12 @@
 All notable changes to `@viatek/design`. Versions follow semver (see SPEC.md 3.4):
 patch for fixes, minor for new components or themes, major when apps must change code.
 
+## v1.3.3 · Nov 27, 2026
+
+Docs only, from ConfigReport's UniFi page.
+
+- **Status words (7.3):** `action needed` and `couldn't check` are danger; `check by hand` (can't be read remotely) is info.
+
 ## v1.3.2 · Nov 27, 2026
 
 From ConfigReport's Server Local Admins page. Additive.
