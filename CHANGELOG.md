@@ -3,6 +3,12 @@
 All notable changes to `@viatek/design`. Versions follow semver (see SPEC.md 3.4):
 patch for fixes, minor for new components or themes, major when apps must change code.
 
+## v1.3.2 · Nov 27, 2026
+
+From ConfigReport's Server Local Admins page. Additive.
+
+- **Flagged item (7.3):** `.vt-tag--flag` for the few entries in a routine list that need a look: danger text and border, weight 600. Routine entries in the same list are muted.
+
 ## v1.3.1 · Nov 14, 2026
 
 Docs only, from the ConfigReport migration. No CSS or token changes.

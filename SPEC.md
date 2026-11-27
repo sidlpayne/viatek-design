@@ -628,6 +628,8 @@ Every app must use the same word-to-color mapping. Add a word to this table befo
 
 **Tag** (`.vt-tag`): a neutral label for words that describe a thing instead of reporting its status, such as `keep`, `archive`, `active`, `inactive`, `deleted`, `suspended`, `not in Pulse`, `never matched`, `permanent`, evidence labels, bucket names and kinds of finding (ConfigReport's reconciliation categories: `missing Datto agent`, `orphaned Datto device`, `archived in IT Glue`, `spec difference`, `stale agent`; whether one needs action goes in a separate status pill on the row). Same size as a pill, mono 12px/500, `--vt-text` on `--vt-surface-2` with a 1px `--vt-border` border, and it keeps the word's own case. Tags are never colored. If a tag starts to mean "this needs action", it is a status and goes in the table above.
 
+**Flagged item** (`.vt-tag--flag`, v1.3.2): in a list of tags where most entries are routine and a few need a look (ConfigReport's server local admins: non-standard admin accounts among Administrator, Domain Admins and localadmin), the ones that need a look use text and a 1px border in `--vt-danger`, weight 600, on `--vt-surface`. Routine entries in the same list use `--vt-text-muted`. Because the meaning can't depend on color alone, the weight differs too, and the screen's help says which entries are flagged. Never use it for a whole list where every entry is flagged; that is a status (7.3).
+
 ### 7.4 Tables
 
 - Container: `--vt-surface`, 1px border, radius-lg, `overflow-x: auto` wrapper.

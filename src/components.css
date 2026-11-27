@@ -337,6 +337,12 @@ button.vt-nav-label:hover { color: var(--vt-text); }
   color: var(--vt-text); background: var(--vt-surface-2); border: 1px solid var(--vt-border);
 }
 .vt-tag .vt-icon { width: 12px; height: 12px; color: var(--vt-text-muted); }
+/* Flagged item (v1.3.2): the few entries in a routine list that need a look. Weight differs too, not just color. */
+.vt-tag--flag {
+  font-weight: 600; color: var(--vt-danger); background: var(--vt-surface);
+  border-color: color-mix(in srgb, var(--vt-danger) 40%, var(--vt-surface));
+}
+.vt-tag--flag .vt-icon { color: var(--vt-danger); }
 
 /* Empty cell value (v1.2.0): a muted hyphen, never an em dash.
    <span class="vt-null"><span aria-hidden="true">-</span><span class="vt-sr-only">none</span></span> */
