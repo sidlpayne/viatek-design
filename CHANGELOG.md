@@ -3,6 +3,12 @@
 All notable changes to `@viatek/design`. Versions follow semver (see SPEC.md 3.4):
 patch for fixes, minor for new components or themes, major when apps must change code.
 
+## v1.3.5 · Nov 28, 2026
+
+From SignalReporter's filter builder, for ConfigReport. Additive.
+
+- **Filter builder (7.25, `.vt-filter`):** conditions of field, operator and value, combined with All (AND) or Any (OR), in a folding panel with a count pill. Kept in the URL.
+
 ## v1.3.4 · Nov 27, 2026
 
 Docs only, from ConfigReport's RMM Alerts page.
