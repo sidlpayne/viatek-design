@@ -779,6 +779,17 @@ For a client PDF, email or template shown inside the app. A bordered card with a
 - **Reorder list** (`.vt-reorder`): rows with a grip handle (`.vt-drag-handle`, a button named "Move <item>"). Mouse: drag the handle, with a 2px `--vt-primary` line where the row will land (`data-drop="before"` or `"after"`) and `data-dragging` on the row being moved. Keyboard: Space picks the row up (`aria-pressed="true"`), arrow keys move it, Space drops it, Escape puts it back. Every move is announced in an `aria-live` region. dnd-kit apps keep its keyboard sensor and use these classes.
 - **Folding panel** (`details.vt-panel.vt-panel--fold`): a card whose body folds away, with the panel head as the `<summary>` and a chevron (`.vt-fold-chevron`) on the right. The disclosure (7.14) stays for fold-out text inside a page or panel.
 
+### 7.25 Filter builder (`.vt-filter`)
+
+Every data page filters the same way: the user adds conditions and combines them with **All (AND)** or **Any (OR)**. It is a builder, not a form: it starts empty, and a page never shows a control for every column at once.
+
+- A folding panel (7.24) titled `Filters`, with the count in a mono pill (`.vt-filter-count`) and a one-line plain-English summary of what is applied (`Priority is any of High, Critical and Open at least 5`).
+- The body holds the match choice (a segmented control, 7.7) and one `.vt-filter-row` per condition: the join word (`Where`, then `and` or `or`), a field select, an operator select, the value, and a small remove icon button. Under it: a Ghost `Add condition` and, on the right, `Clear all`.
+- Operators follow what the field is. Text: contains, does not contain, is, is not, starts with. Choice: is any of, is none of (the values as filter chips, 7.13). Number: is, is not, greater than, at least, less than, at most. Date: is, before, after, on or before, on or after. Yes/no: is. Every kind but yes/no also has is empty and is not empty.
+- An empty value matches only `is empty`; it is never "less than" or "is not" anything. A half-built condition (no value yet) does nothing and does not count.
+- The applied filter lives in the URL (`?f=<field>:<op>:<value>`, repeatable, and `?match=any`), so a filtered view can be bookmarked and shared. Unknown fields or operators in a link are dropped.
+- Under 700px each row stacks, with the remove button beside the value.
+
 ---
 
 ## 8. Theme picker

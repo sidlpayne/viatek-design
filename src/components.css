@@ -1192,3 +1192,27 @@ details.vt-panel--fold > summary::-webkit-details-marker { display: none; }
 details.vt-panel--fold > summary:hover .vt-fold-chevron { color: var(--vt-text); }
 .vt-fold-chevron { color: var(--vt-text-muted); transform: rotate(-90deg); transition: transform var(--vt-dur) var(--vt-ease); }
 details.vt-panel--fold[open] .vt-fold-chevron { transform: none; }
+
+/* 7.25 Filter builder (from SignalReporter's FilterBuilder; ConfigReport adopts it).
+   <details class="vt-panel vt-panel--fold vt-filter"><summary class="vt-panel-head">..Filters (2)..</summary>
+     <div class="vt-filter-body">
+       <div class="vt-filter-match"><span class="vt-field-label">Show rows that match</span><div class="vt-segmented">All (AND) | Any (OR)</div></div>
+       <div class="vt-filter-row"><span class="vt-filter-join">Where|and|or</span><select field/><select operator/><div class="vt-filter-value">value</div><button class="vt-icon-btn vt-icon-btn--sm">x</button></div>
+       <div class="vt-actions">Add condition <span class="vt-filter-spacer"></span> Clear all</div>
+     </div></details> */
+.vt-filter { margin-bottom: 16px; }
+.vt-filter .vt-panel-head h3 { margin: 0; }
+.vt-filter-body { display: flex; flex-direction: column; gap: 12px; }
+.vt-filter-match { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+.vt-filter-row { display: grid; grid-template-columns: 48px minmax(140px, 200px) minmax(140px, 180px) minmax(0, 1fr) auto; gap: 8px; align-items: start; }
+.vt-filter-join { line-height: var(--vt-control-h); text-align: right; color: var(--vt-text-muted); font-size: 13px; }
+.vt-filter-value .vt-chips { min-height: var(--vt-control-h); align-items: center; flex-wrap: wrap; }
+.vt-filter-row > .vt-icon-btn { margin-top: 6px; }
+.vt-filter-spacer { flex: 1; }
+.vt-filter-count { font: 500 11px/1 var(--vt-font-mono); padding: 3px 7px; border-radius: 999px; background: var(--vt-primary-soft); color: var(--vt-text); font-variant-numeric: tabular-nums; }
+@media (max-width: 700px) {
+  .vt-filter-row { grid-template-columns: 1fr auto; }
+  .vt-filter-join { text-align: left; line-height: 1.4; grid-column: 1 / -1; }
+  .vt-filter-row > .vt-field, .vt-filter-value { grid-column: 1 / 2; }
+  .vt-filter-row > .vt-icon-btn { grid-column: 2; grid-row: 2; }
+}
