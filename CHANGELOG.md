@@ -3,6 +3,12 @@
 All notable changes to `@viatek/design`. Versions follow semver (see SPEC.md 3.4):
 patch for fixes, minor for new components or themes, major when apps must change code.
 
+## v1.3.4 · Nov 27, 2026
+
+Docs only, from ConfigReport's RMM Alerts page.
+
+- **Severity (7.3):** Datto RMM's `moderate` maps to `medium` (info) and `information` to `info` (muted).
+
 ## v1.3.3 · Nov 27, 2026
 
 Docs only, from ConfigReport's UniFi page.

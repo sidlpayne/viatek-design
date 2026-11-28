@@ -620,7 +620,7 @@ Envoy's orange "Go" and "Touch" buttons become standard Primary buttons. The "Lo
 
 Words added in v1.3.0, with the reason where it is not obvious: `accepted risk` and `false positive` are decisions, not problems, so muted. `off` is warning because it means a watcher that should be running is not. `came back` and `didn't stick` mean a fix failed, so danger. `ready` (generated, waiting for review) is info, like `ready to send`. `review` (has items to check before sending) is warning. Added in v1.3.1: `generated` (a report or document that still has to be reviewed or sent) is info, like `ready`; it is not success, because `sent` is the finished state. An app where nothing follows generation uses `done` instead.
 
-**Severity** uses the same pill: `critical` danger, `high` warning, `medium` info, `low` muted, `info` muted. Medium is blue on purpose so every level looks different. Apps that show medium in yellow today change it.
+**Severity** uses the same pill: `critical` danger, `high` warning, `medium` info, `low` muted, `info` muted. Datto RMM's names map the same way: `moderate` is `medium` (info) and `information` is `info` (muted) (v1.3.4). Medium is blue on purpose so every level looks different. Apps that show medium in yellow today change it.
 
 **Score bands** have their own pills (7.18): `strong`, `good`, `needs work`, `at risk`, `not scored`.
 
